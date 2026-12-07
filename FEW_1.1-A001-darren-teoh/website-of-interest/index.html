@@ -23,7 +23,7 @@
 
   <body>
     <!-- Header and Navigation -->
-    <header id="top" class="site-header">
+    <header id="top" class="site-header sticky-top">
       <nav class="navbar navbar-expand-lg navbar-dark container py-3">
         <a class="navbar-brand brand-link" href="#top"> PIANO WORLD </a>
 
@@ -39,7 +39,7 @@
         >
           <span class="navbar-toggler-icon"></span>
         </button>
-
+        
         <div class="navbar-nav ms-auto gap-lg-3">
           <a class="nav-link" href="#home">Home</a>
           <a class="nav-link" href="#types">Piano Types</a>
@@ -138,11 +138,9 @@
 
           <div class="row align-items-center g-5">
             <div class="col-12 col-lg-6">
-              <img
-                class="feature-image"
+              <img class="feature-image"
                 src="images/Feature.png"
-                alt="Close up of piano keys"
-              />
+                alt="Close up of piano keys" />
             </div>
 
             <div class="col-12 col-lg-6">
@@ -235,6 +233,18 @@
       <section id="benefits" class="benefits-section py-5">
         <div class="container">
           <div class="row align-items-center g-5">
+
+<!-- Piano Video -->
+            <div class="col-12 col-lg-6">
+              <video class="benefit-video" controls>
+                <source
+                  src="images/Piano-Video.mp4"
+                  type="video/mp4"
+                />
+                Your browser does not support the video tag.
+              </video>
+            </div>
+
             <div class="col-12 col-lg-6">
               <p class="eyebrow">04 / Enjoy the Music</p>
               <h2 class="section-title">Benefits of Playing Piano</h2>
@@ -268,16 +278,7 @@
               </div>
             </div>
 
-            <!-- Piano Video -->
-            <div class="col-12 col-lg-6">
-              <video class="benefit-video" controls>
-                <source
-                  src="images/Piano-Video.mp4"
-                  type="video/mp4"
-                />
-                Your browser does not support the video tag.
-              </video>
-            </div>
+            
           </div>
         </div>
       </section>
